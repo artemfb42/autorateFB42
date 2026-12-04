@@ -44,11 +44,11 @@
 | S5-22 | Репетиція захисту з таймером і бліцом по одному питанню кожному | СМ | протокол у [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md), новий розділ «Протокол репетиції» | To do | — |
 | S5-23 | Ретроспектива семестру (Start / Stop / Continue за 5 спринтів) | СМ | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | In progress | `504e6b0` — шаблон; за вимогою викладача заповнюється на занятті, не оцінюється |
 | S5-24 | Peer-review форма — кожен особисто | усі | форма викладача | To do | — |
-| S5-25 | Посилання на трекер і sprint5 у README репозиторію | КТ | [README.md](https://github.com/artemfb42/autorateFB42/blob/main/README.md) у корені | To do | — |
+| S5-25 | Посилання на трекер і sprint5 у README репозиторію | КТ | [README.md](https://github.com/artemfb42/autorateFB42/blob/main/README.md) у корені | Done | `6daedb0 ` |
 
 ### Підсумок на 04.12.2026
 
-Done — 19 (S5-01…S5-18, S5-20), In progress — 1 (S5-23), To do — 5 (S5-19, S5-21, S5-22, S5-24, S5-25).  
+Done — 20 (S5-01…S5-18, S5-20), In progress — 1 (S5-23), To do — 4 (S5-19, S5-21, S5-22, S5-24, S5-25).  
 Результат регресії: 98 кейсів — 78 Passed / 19 Failed / 1 Blocked; 20 дефектів, з них 16 відкритих
 (13 Open, 2 Reopened, 1 New — регресійний BUG-020); рішення за метриками — **no-go** (К3, К4, К6 не виконано).
 
