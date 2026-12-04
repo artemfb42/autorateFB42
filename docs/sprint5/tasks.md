@@ -38,7 +38,7 @@
 | S5-16 | Звіт: розділи 6–7 | ІТ | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c`; уточнення розд. 7 — `d320701` |
 | S5-17 | Звіт: розділ 8 і матриця в додатку | ТА | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c` |
 | S5-18 | Рецензія звіту на повноту 9 розділів і DoD; зауваження → «виправлено» | СМ | [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md) | Done | `3c7580b`, `2d7a607`; відкриті зауваження З-2, З-4 |
-| S5-19 | Висновок аудитора: чи випливає go/no-go з метрик, чи пороги встановлено до прогону, розбіжності журнал / трекер / матриця; 5 каверзних питань | АО | [auditor-opinion.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/auditor-opinion.md) | To do | — |
+| S5-19 | Висновок аудитора: чи випливає go/no-go з метрик, чи пороги встановлено до прогону, розбіжності журнал / трекер / матриця; 5 каверзних питань | АО | [auditor-opinion.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/auditor-opinion.md) | Done | `5df7093` |
 | S5-20 | Експорт звіту в PDF | КТ | [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf) | Done | `bcf2f3c`, оновлено `d320701` |
 | S5-21 | Презентація на 10 слайдів, розподіл слайдів | КТ | [presentation.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/presentation.pdf) | To do | — |
 | S5-22 | Репетиція захисту з таймером і бліцом по одному питанню кожному | СМ | протокол у [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md), новий розділ «Протокол репетиції» | To do | — |
@@ -48,7 +48,7 @@
 
 ### Підсумок на 04.12.2026
 
-Done — 20 (S5-01…S5-18, S5-20), In progress — 1 (S5-23), To do — 4 (S5-19, S5-21, S5-22, S5-24, S5-25).  
+Done — 21 (S5-01 … S5-20), In progress — 1 (S5-23), To do — 3 (S5-21, S5-22, S5-24, S5-25).  
 Результат регресії: 98 кейсів — 78 Passed / 19 Failed / 1 Blocked; 20 дефектів, з них 16 відкритих
 (13 Open, 2 Reopened, 1 New — регресійний BUG-020); рішення за метриками — **no-go** (К3, К4, К6 не виконано).
 
