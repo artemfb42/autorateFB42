@@ -114,7 +114,7 @@ Skipped: 1 — `emptyCommentIsRejectedAsRequired`, вимкнений до рі�
 | Група | Дефекти | Статус після регресії |
 |---|---|---|
 | Новий регресійний дефект модуля | BUG-020 ([#25](https://github.com/artemfb42/autorateFB42/issues/25)) | New |
-| Виправлення підтверджено | BUG-014, BUG-016, BUG-017, BUG-019 | Verified |
+| Виправлення підтверджено | BUG-014, BUG-016, BUG-017, BUG-019 | Closed (verified) |
 | Виправлення не підтверджено | BUG-015, BUG-018 | Reopened |
 | Дефекти demo (відтворюються) | BUG-001…BUG-013 | Open |
 

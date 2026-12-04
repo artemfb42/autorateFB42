@@ -11,13 +11,12 @@
 | Група | Дефекти | Результат на v2 | Статус після регресії |
 |---|---|---|---|
 | Новий регресійний (модуль) | BUG-020 | тест, що проходив на v1, падає на v2 | **New** |
-| Виправлення модуля підтверджено | BUG-014, BUG-016, BUG-017, BUG-019 | тести проходять (Failed → Passed) | **Verified** |
+| Виправлення модуля підтверджено | BUG-014, BUG-016, BUG-017, BUG-019 | тести проходять (Failed → Passed) | **Closed (verified)** |
 | Виправлення модуля не підтверджено | BUG-015, BUG-018 | тести падають з тим самим результатом (Failed → Failed) | **Reopened** |
 | Дефекти demo | BUG-001…BUG-013 | усі 13 відтворюються (Failed → Failed) | **Open** |
 | Нові дефекти demo | — | не знайдено | — |
 
-Разом: 20 дефектів, з них відкритих 16 (13 Open, 2 Reopened, 1 New), виправлення підтверджено для 4 (Verified).
-Issues зі статусом Verified залишено відкритими до рішення Керівника тестування про закриття.
+Разом: 20 дефектів, з них відкритих 16 (13 Open, 2 Reopened, 1 New), виправлення підтверджено й Issues закрито для 4 (Closed (verified), 04.12.2026).
 
 ---
 
@@ -184,17 +183,16 @@ JDK 17.0.21, Windows 11; звіти — [surefire-v1](surefire-v1/) і [surefire
 
 | Bug ID | Issue | Вимога | Severity | Тест | Падіння v1 | Падіння v2 | Причина в коді v2 | Статус після |
 |---|---|---|---|---|---|---|---|---|
-| BUG-014 | [#15](https://github.com/artemfb42/autorateFB42/issues/15) | BL-10 | Normal | `RatingAggregatorTest.roundsHalfUpToOneDecimal` | 4 / 4 | 0 / 4 | `RoundingMode.HALF_UP` | **Verified** |
+| BUG-014 | [#15](https://github.com/artemfb42/autorateFB42/issues/15) | BL-10 | Normal | `RatingAggregatorTest.roundsHalfUpToOneDecimal` | 4 / 4 | 0 / 4 | `RoundingMode.HALF_UP` | **Closed (verified)** |
 | BUG-015 | [#19](https://github.com/artemfb42/autorateFB42/issues/19) | BL-20 | Major | `RatingAggregatorTest.modelNeedsAtLeastThreeVotes` | 1 / 4 | 1 / 4 | лишилось `votes() > MIN_VOTES` | **Reopened** |
-| BUG-016 | [#22](https://github.com/artemfb42/autorateFB42/issues/22) | BL-30 | Critical | `VoteValidatorTest.sameUserOtherModelIsAccepted` | 1 / 1 | 0 / 1 | перевірка пари `userId` + `modelId` | **Verified** |
-| BUG-017 | [#21](https://github.com/artemfb42/autorateFB42/issues/21) | BL-40 | Major | `VoteValidatorTest.ratingWithinRangeIsAccepted` | 1 / 5 | 0 / 5 | `rating > 5` | **Verified** |
+| BUG-016 | [#22](https://github.com/artemfb42/autorateFB42/issues/22) | BL-30 | Critical | `VoteValidatorTest.sameUserOtherModelIsAccepted` | 1 / 1 | 0 / 1 | перевірка пари `userId` + `modelId` | **Closed (verified)** |
+| BUG-017 | [#21](https://github.com/artemfb42/autorateFB42/issues/21) | BL-40 | Major | `VoteValidatorTest.ratingWithinRangeIsAccepted` | 1 / 5 | 0 / 5 | `rating > 5` | **Closed (verified)** |
 | BUG-018 | [#17](https://github.com/artemfb42/autorateFB42/issues/17) | BL-60 | Normal | `ModelSearchTest.blankQueryGivesEmptyResult` | 4 / 4 | 4 / 4 | порожній запит і далі повертає весь каталог | **Reopened** |
-| BUG-019 | [#18](https://github.com/artemfb42/autorateFB42/issues/18) | BL-70 | Major | `ModelSearchTest.sortsByRatingDescending` | 1 / 1 | 0 / 1 | `comparingDouble(...).reversed()` | **Verified** |
+| BUG-019 | [#18](https://github.com/artemfb42/autorateFB42/issues/18) | BL-70 | Major | `ModelSearchTest.sortsByRatingDescending` | 1 / 1 | 0 / 1 | `comparingDouble(...).reversed()` | **Closed (verified)** |
 
 «Падіння» — кількість наборів параметризованого тесту, що впали, із загальної кількості.
 
-**Verified** — виправлення підтверджено тестом; Issue залишено відкритим із міткою `verified` до рішення Керівника тестування
-про закриття. Метрики рахують Verified як невідкритий дефект.  
+**Closed (verified)** — виправлення підтверджено тестом (коментар верифікації в Issue); Керівник тестування закрив Issue 04.12.2026.  
 **Reopened** — заявлене виправлення не підтверджено; Issue відкрито з міткою `reopened`, дефект повертається розробнику.
 BUG-015 (Major) провалює критерій **К6** («Reopened Major і вище = 0»).
 

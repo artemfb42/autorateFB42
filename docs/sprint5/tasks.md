@@ -42,7 +42,7 @@
 | S5-20 | Експорт звіту в PDF | КТ | [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf) | Done | `bcf2f3c`, оновлено `d320701` |
 | S5-21 | Презентація на 10 слайдів, розподіл слайдів | КТ | [presentation.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/presentation.pdf) | To do | — |
 | S5-22 | Репетиція захисту з таймером і бліцом по одному питанню кожному | СМ | протокол у [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md), новий розділ «Протокол репетиції» | To do | — |
-| S5-23 | Ретроспектива семестру (Start / Stop / Continue за 5 спринтів) | СМ | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | In progress | `504e6b0` — шаблон; заповнюється на занятті, не оцінюється |
+| S5-23 | Ретроспектива семестру (Start / Stop / Continue за 5 спринтів) | СМ | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | In progress | `504e6b0` — шаблон; за вимогою викладача заповнюється на занятті, не оцінюється |
 | S5-24 | Peer-review форма — кожен особисто | усі | форма викладача | To do | — |
 | S5-25 | Посилання на трекер і sprint5 у README репозиторію | КТ | [README.md](https://github.com/artemfb42/autorateFB42/blob/main/README.md) у корені | To do | — |
 
