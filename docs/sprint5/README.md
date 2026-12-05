@@ -40,11 +40,11 @@
 | Журнал регресії: 98 кейсів, підсумок, порівняння Surefire | [regression-log.xlsx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/regression-log.xlsx) | Бурмай Ю., Собко А. | готово |
 | Матриця простежуваності, непокриті вимоги, дефекти, метрики | [traceability-matrix.xlsx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/traceability-matrix.xlsx) | Собко А. | готово |
 | Регресійний дефект, верифікація виправлень, дефекти demo | [defects-regression.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/defects-regression.md) | Бурмай Ю. | готово |
-| Ретроспектива семестру | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | Деркач Ю. | не оцінюється |
-| Звіт про якість продукту | [quality-report.docx](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/quality-report.docx), [quality-report.pdf](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/quality-report.pdf) | Найда В., Собко А., Бурмай Ю. | у роботі |
-| Рецензія звіту, протокол репетиції | [review-checklist.md](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/review-checklist.md) | Деркач Ю. | у роботі |
-| Висновок аудитора | [auditor-opinion.md](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/auditor-opinion.md) | Фощій Д. | у роботі |
-| Презентація захисту | [presentation.pdf](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/presentation.pdf) | Найда В. | у роботі |
+| Ретроспектива семестру | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | Деркач Ю. | шаблон є. не оцінюється |
+| Звіт про якість продукту | [quality-report.docx](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/quality-report.docx), [quality-report.pdf](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/quality-report.pdf) | Найда В., Собко А., Бурмай Ю. | готово |
+| Рецензія звіту, протокол репетиції | [review-checklist.md](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/review-checklist.md) | Деркач Ю. | готово |
+| Висновок аудитора | [auditor-opinion.md](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/auditor-opinion.md) | Фощій Д. | готово |
+| Презентація захисту | [presentation.pdf](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/presentation.pdf) | Найда В. | готово |
 | Таблиця задач S5-01…S5-25 | [tasks.md](https://github.com/artemfb42/autorateFB42/new/main/docs/sprint5/tasks.md) | Деркач Ю. | готово |
 | Трекер дефектів | [GitHub Issues](https://github.com/artemfb42/autorateFB42/issues) | — | — |
 
