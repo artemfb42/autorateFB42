@@ -1,7 +1,7 @@
 # Рецензія звіту про якість — чекліст Скрам-майстра
 
 **Спринт 5, команда $Win (ФБ-42).** Рецензент: Деркач Юрій (СМ). Об'єкт: [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx)
-(PDF — [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf)), коміт `bcf2f3c` від 03.12.2026.  
+(PDF — [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf)), коміт `d48d620` від 07.12.2026.  
 Правило: зауваження записується з місцем у звіті; автор розділу виправляє; рецензент перевіряє і ставить «виправлено» з комітом.
 Звірка виконана з артефактами репозиторію станом на коміт `bcf2f3c`: журнал, матриця, [defects-regression.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/defects-regression.md), Surefire, Issues.
 
