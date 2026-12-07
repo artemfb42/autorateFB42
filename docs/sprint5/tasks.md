@@ -33,20 +33,20 @@
 | S5-11 | Звіт про регресійний дефект BUG-020 (+ нові дефекти, якщо є) | ІТ | [defects-regression.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/defects-regression.md), новий Issue | Done | Issue [#25](https://github.com/artemfb42/autorateFB42/issues/25); `797ebe9` |
 | S5-12 | Матриця простежуваності для всіх 40 вимог, аркуш «Непокриті» з причинами | ТА | [traceability-matrix.xlsx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/traceability-matrix.xlsx) | Done | `881f360` |
 | S5-13 | Метрики п. 3.5 з формулами, числами й інтерпретацією | ТА | [traceability-matrix.xlsx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/traceability-matrix.xlsx), аркуш «Метрики»; розділ 8 звіту | Done | `881f360` |
-| S5-14 | Звіт: титул, резюме, розділи 1–3, 9 | КТ | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c` |
+| S5-14 | Звіт: титул, резюме, розділи 1–3, 9 | КТ | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c`; розд. 1 (BPMN, user stories) і розд. 9 — `d48d620` |
 | S5-15 | Звіт: розділи 4–5 | ТА | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c` |
 | S5-16 | Звіт: розділи 6–7 | ІТ | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c`; уточнення розд. 7 — `d320701` |
 | S5-17 | Звіт: розділ 8 і матриця в додатку | ТА | [quality-report.docx](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.docx) | Done | `bcf2f3c` |
-| S5-18 | Рецензія звіту на повноту 9 розділів і DoD; зауваження → «виправлено» | СМ | [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md) | Done | `3c7580b`, `2d7a607`, `52d3ccf`; усі 4 зауваження закрито |
+| S5-18 | Рецензія звіту на повноту 9 розділів і DoD; зауваження → «виправлено» | СМ | [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md) | Done | `3c7580b`, `2d7a607`, `52d3ccf`; усі 5 зауважень закрито (З-5 — `878874c`) |
 | S5-19 | Висновок аудитора: чи випливає go/no-go з метрик, чи пороги встановлено до прогону, розбіжності журнал / трекер / матриця; 5 каверзних питань | АО | [auditor-opinion.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/auditor-opinion.md) | Done | `5df7093` |
-| S5-20 | Експорт звіту в PDF | КТ | [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf) | Done | `bcf2f3c`, оновлено `d320701` |
+| S5-20 | Експорт звіту в PDF | КТ | [quality-report.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/quality-report.pdf) | Done | `bcf2f3c`, оновлено `d48d620` |
 | S5-21 | Презентація на 10 слайдів, розподіл слайдів | КТ | [presentation.pdf](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/presentation.pdf) | Done | `2a4460e`, `804d433` |
 | S5-22 | Репетиція захисту з таймером і бліцом по одному питанню кожному | СМ | протокол у [review-checklist.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/review-checklist.md), новий розділ «Протокол репетиції» | Done | `36617d9`; протокол — `review-checklist.md`, розд. 5 |
 | S5-23 | Ретроспектива семестру (Start / Stop / Continue за 5 спринтів) | СМ | [retro-semester.md](https://github.com/artemfb42/autorateFB42/blob/main/docs/sprint5/retro-semester.md) | In progress | `504e6b0` — шаблон; за вимогою викладача заповнюється на занятті, не оцінюється |
 | S5-24 | Peer-review форма — кожен особисто | усі | форма викладача | To do | — |
 | S5-25 | Посилання на трекер і sprint5 у README репозиторію | КТ | [README.md](https://github.com/artemfb42/autorateFB42/blob/main/README.md) у корені | Done | `6daedb0` |
 
-### Підсумок на 05.12.2026
+### Підсумок на 07.12.2026
 
 Done — 23 (S5-01…S5-22, S5-25), In progress — 1 (S5-23), To do — 1 (S5-24).  
 Результат регресії: 98 кейсів — 78 Passed / 19 Failed / 1 Blocked; 20 дефектів, з них 16 відкритих
